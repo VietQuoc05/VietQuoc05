@@ -8,11 +8,15 @@ I’m currently working on: Developing and optimizing full-stack web application
 
 Languages
 
-<img src="https://skillicons.dev/icons?i=java,ts,js&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,ts,js,dart&theme=dark" />
 
 Frontend
 
 <img src="https://skillicons.dev/icons?i=react,nextjs,vue,astro&theme=dark" />
+
+Mobile
+
+<img src="https://skillicons.dev/icons?i=flutter&theme=dark" />
 
 Backend
 
