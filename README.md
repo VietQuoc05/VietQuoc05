@@ -1,5 +1,5 @@
 # About Me:
-Fullstack developer with a Forward Deployed Engineer (FDE) mindset: I enjoy working close to real problems, turning customer requirements into reliable, production-ready systems, from the first prototype to deployment and operations.
+Fullstack developer with a Forward Deployed Engineer (FDE) mindset: I work close to real problems and turn requirements into reliable, production-ready systems, from prototype to deployment. Currently deepening my knowledge of large-scale database systems, including replication, sharding, indexing, and query optimization.
 
 ## Socials:
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white)](mailto:ngquoc0112@gmail.com)
