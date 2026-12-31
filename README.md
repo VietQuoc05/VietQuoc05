@@ -10,7 +10,7 @@ Languages
 
 <img src="https://skillicons.dev/icons?i=java,ts,dart&theme=dark" />
 
-Frontend
+Website
 
 <img src="https://skillicons.dev/icons?i=react,nextjs,vue,astro&theme=dark" />
 
