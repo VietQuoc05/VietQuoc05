@@ -1,5 +1,5 @@
 # About Me:
-I'm a fullstack developer with backgrounds in OOP and SQL. I have the ability to work with real problems. Currently deepening my knowledge of large-scale database systems, including replication, sharding, indexing, and query optimization. I would love to develop and manage a super app.
+I'm a fullstack developer with background in OOP and SQL. I have the ability to work with real problems. Currently deepening my knowledge of large-scale database systems, including replication, sharding, indexing, and query optimization. I would love to develop and manage a super app.
 
 ## Socials:
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white)](mailto:ngquoc0112@gmail.com)
