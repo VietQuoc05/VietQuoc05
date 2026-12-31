@@ -8,7 +8,7 @@ Fullstack developer with a Forward Deployed Engineer (FDE) mindset: I work close
 
 Languages
 
-<img src="https://skillicons.dev/icons?i=java,ts,js,dart&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,ts,dart&theme=dark" />
 
 Frontend
 
